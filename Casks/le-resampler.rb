@@ -1,6 +1,6 @@
 cask "le-resampler" do
-  version "0.1.25"
-  sha256 "609ffbae64228d186d568791c635e2c18d6458dc276d9023e973b6cdf927ff19"
+  version "0.1.26"
+  sha256 "57806e99fdbd4a6bc74a349f545b5554c25a3140ca294adc9c896895926debb6"
 
   url "https://github.com/flug/Le-Resampler/releases/download/v#{version}/Le%20Resampler_#{version}_universal.dmg"
   name "Le Resampler"
